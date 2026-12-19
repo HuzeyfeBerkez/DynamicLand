@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DynamicLand</string>
+    <string name="a11y_desc">DynamicLand erişilebilirlik hizmeti, dinamik adanın durum çubuğu bölgesinde görüntülenebilmesi ve kullanıcı dokunma hareketlerine (genişletme, ekran görüntüsü alma, ekranı kilitleme) yanıt verebilmesi için kullanılır. Ekran içeriği okunmaz, toplanmaz veya paylaşılmaz.</string>
+    <string name="fgs_active">DynamicLand aktif</string>
+
+    <!-- Biçimler & Birimler -->
+    <string name="fmt_percent">%%%1$d</string>
+    <string name="unit_sec">sn</string>
+
+    <!-- Sekmeler -->
+    <string name="tab_general">Genel</string>
+    <string name="tab_music">Müzik</string>
+    <string name="tab_events">Olaylar</string>
+    <string name="tab_live">Canlı</string>
+    <string name="tab_widget">Widget</string>
+    <string name="tab_gestures">Hareketler</string>
+
+    <!-- Bölüm Başlıkları -->
+    <string name="sec_preview">ÖNİZLEME</string>
+    <string name="sec_status_perms">DURUM VE İZİNLER</string>
+    <string name="sec_hyperos">HYPEROS &amp; ANDROID 13 UYUMLULUK</string>
+    <string name="sec_test">TEST</string>
+    <string name="sec_size_pos">BOYUT VE KONUM</string>
+    <string name="sec_theme_palette">TEMA VE RENK PALETİ</string>
+    <string name="sec_notif_screen">BİLDİRİM VE EKRAN</string>
+    <string name="sec_profiles_backup">PROFİLLER VE YEDEK</string>
+    <string name="sec_music_card">MÜZİK KARTI</string>
+    <string name="sec_event_size">OLAY BOYUTU</string>
+    <string name="sec_system_events">SİSTEM OLAYLARI</string>
+    <string name="sec_live_activities">CANLI ETKİNLİKLER</string>
+    <string name="sec_idle_widget">BOŞTA WİDGET</string>
+    <string name="sec_weather">HAVA DURUMU</string>
+    <string name="sec_quick_shortcuts">HIZLI KISAYOLLAR</string>
+    <string name="sec_gestures">HAREKETLER</string>
+
+    <!-- Butonlar & Kontroller -->
+    <string name="btn_start">Başlat</string>
+    <string name="btn_stop">Durdur</string>
+    <string name="btn_setup">Ayarla</string>
+    <string name="btn_cancel">İptal</string>
+    <string name="btn_go_settings">Ayarlara Git</string>
+    <string name="btn_app_info_restricted">Uygulama Bilgileri (Kısıtlı Ayarlar)</string>
+    <string name="btn_autostart">Otomatik Başlatma İzni</string>
+    <string name="btn_battery_unrestricted">Pil Tasarrufu: Kısıtlama Yok</string>
+    <string name="btn_test_notif">Test bildirimi</string>
+    <string name="btn_preview_call">Gelen arama önizle</string>
+    <string name="btn_preview_music">Müzik kartı önizle</string>
+    <string name="btn_preview_live">Canlı etkinlik önizle</string>
+    <string name="btn_test_hud">Sistem olayı dene</string>
+    <string name="btn_phone_floating_notif">Telefon Kayan Bildirim Ayarı</string>
+    <string name="btn_app_filter">Uygulama filtresi</string>
+    <string name="btn_backup_clipboard">Yedekle (Panoya)</string>
+    <string name="btn_restore_clipboard">Geri Yükle (Panodan)</string>
+    <string name="btn_reset">Sıfırla</string>
+    <string name="btn_save_refresh">Kaydet ve Yenile</string>
+    <string name="btn_open_app">Uygulamayı Aç</string>
+    <string name="btn_close">Kapat</string>
+    <string name="btn_clear_all">Tümünü Temizle</string>
+    <string name="btn_pick_app">Uygulama Seç</string>
+    <string name="fmt_picked_app">Uygulama: %1$s</string>
+
+    <!-- Kaydırıcılar & Anahtarlar -->
+    <string name="lbl_width">Uzunluk</string>
+    <string name="lbl_height">Kalınlık</string>
+    <string name="lbl_top_margin">Yukarıdan mesafe</string>
+    <string name="lbl_x_offset">Yatay kaydırma</string>
+    <string name="lbl_theme">Ada teması</string>
+    <string name="lbl_palette">Renk paleti</string>
+    <string name="lbl_open_anim">Açılış animasyonu</string>
+    <string name="lbl_bounce">Akışkanlık</string>
+    <string name="lbl_motion_blur">Hareket bulanıklığı</string>
+    <string name="lbl_notif_glow">Bildirim parıltısı</string>
+    <string name="lbl_show_lockscreen">Kilit ekranında göster</string>
+    <string name="lbl_hide_fullscreen">Durum çubuğu / tam ekranda gizle</string>
+    <string name="lbl_suppress_sys_notif">Sistem bildirimlerini gizle</string>
+    <string name="lbl_privacy_mode">Gizlilik modu</string>
+    <string name="lbl_notif_duration">Bildirim süresi</string>
+    <string name="lbl_always_visible">Her zaman görünür</string>
+    <string name="lbl_idle_width">Sürekli açık uzunluk</string>
+    <string name="lbl_idle_height">Sürekli açık kalınlık</string>
+    <string name="lbl_boot_autostart">Açılışta otomatik başlat</string>
+    <string name="lbl_compact_style">Küçük ada stili</string>
+    <string name="lbl_topright_logo_size">Sağ üst uygulama logosu boyutu</string>
+    <string name="lbl_wave_bar">Dalgalı ilerleme çubuğu</string>
+    <string name="lbl_hud_extra_w">Ekstra genişlik (0 = otomatik kompakt)</string>
+    <string name="lbl_hud_extra_h">Ekstra yükseklik</string>
+    <string name="lbl_hud_duration">Gösterim süresi</string>
+    <string name="lbl_ev_volume">Ses çubuğu</string>
+    <string name="lbl_ev_brightness">Parlaklık çubuğu</string>
+    <string name="lbl_ev_torch">El feneri</string>
+    <string name="lbl_ev_hotspot">Hotspot</string>
+    <string name="lbl_ev_location">Konum (GPS)</string>
+    <string name="lbl_ev_saver">Pil tasarrufu</string>
+    <string name="lbl_ev_temp">Cihaz ısındı</string>
+    <string name="lbl_temp_threshold">Sıcaklık eşiği</string>
+    <string name="lbl_ev_charge">Şarj &amp; Hızlı şarj</string>
+    <string name="lbl_ev_full">Pil doldu</string>
+    <string name="lbl_ev_low">Düşük pil</string>
+    <string name="lbl_low_pct">Düşük pil eşiği</string>
+    <string name="lbl_ev_net">İnternet durumu</string>
+    <string name="lbl_ev_bt">Bluetooth bağlandı</string>
+    <string name="lbl_ev_bt_off">Bluetooth kesildi</string>
+    <string name="lbl_ev_ringer">Zil / titreşim / sessiz</string>
+    <string name="lbl_ev_dnd">Rahatsız Etme</string>
+    <string name="lbl_ev_air">Uçak modu</string>
+    <string name="lbl_ev_headset">Kulaklık</string>
+    <string name="lbl_privacy_dots">Kamera / mikrofon noktası</string>
+    <string name="lbl_live_activities">Canlı etkinlikler</string>
+    <string name="lbl_calls">Aramalar</string>
+    <string name="lbl_live_clock">Saat, sayaç ve alarm</string>
+    <string name="lbl_live_navi">Navigasyon</string>
+    <string name="lbl_live_rec">Ekran kaydı</string>
+    <string name="lbl_live_dl">İndirme halkası</string>
+    <string name="lbl_idle_widget_desc">Kamera deliği sol ve sağına yerleşir.</string>
+    <string name="lbl_widget_type">Widget türü</string>
+    <string name="lbl_cutout_gap">Kamera boşluğu</string>
+    <string name="hint_weather_city">Şehir (Boşsa otomatik)</string>
+    <string name="lbl_weather_waiting">Otomatik bekleniyor</string>
+    <string name="lbl_updating">Güncelleniyor...</string>
+    <string name="lbl_quick_panel_enable">Hızlı kısayol menüsü</string>
+    <string name="lbl_slot_1">1. Buton (Sol)</string>
+    <string name="lbl_slot_2">2. Buton (Orta)</string>
+    <string name="lbl_slot_3">3. Buton (Sağ)</string>
+    <string name="lbl_act_tap">Tek dokunma</string>
+    <string name="lbl_act_double_tap">Çift dokunma</string>
+    <string name="lbl_act_long_press">Uzun basma</string>
+    <string name="lbl_act_swipe_up">Yukarı kaydır</string>
+    <string name="lbl_act_swipe_down">Aşağı kaydır</string>
+    <string name="hint_search">Ara...</string>
+
+    <!-- Seçenekler & Segmentler -->
+    <string name="theme_classic">Klasik</string>
+    <string name="theme_liquid">Liquid Glass</string>
+    <string name="theme_neon">Neon</string>
+    <string name="theme_smoked">Koyu Cam</string>
+    <string name="pal_dynamic">Dinamik</string>
+    <string name="pal_aurora">Aurora</string>
+    <string name="pal_sunset">Gün Batımı</string>
+    <string name="pal_emerald">Zümrüt</string>
+    <string name="pal_mono">Siyah-Beyaz</string>
+    <string name="anim_spring">Yaylanma</string>
+    <string name="anim_punch">Kameradan</string>
+    <string name="style_plain">Sade</string>
+    <string name="style_gradient">Gradyan</string>
+    <string name="style_glow">Parıltı</string>
+    <string name="prof_mono">Siyah-Beyaz</string>
+    <string name="prof_liquid">Liquid Glass</string>
+    <string name="prof_minimal">Minimal</string>
+    <string name="widget_none">Yok</string>
+    <string name="widget_clock">Saat</string>
+    <string name="widget_battery">Pil</string>
+    <string name="widget_steps">Adım</string>
+    <string name="widget_weather">Hava</string>
+
+    <!-- Hızlı Kısayollar & Hareketler -->
+    <string name="slot_torch">El Feneri</string>
+    <string name="slot_torch_on">Fener Açık</string>
+    <string name="slot_screenshot">Ekran Görüntüsü</string>
+    <string name="slot_screenshot_short">Ekran Gör.</string>
+    <string name="slot_lock">Ekran Kilitle</string>
+    <string name="slot_lock_short">Kilitle</string>
+    <string name="slot_notifs">Bildirim Paneli</string>
+    <string name="slot_notifs_short">Bildirimler</string>
+    <string name="slot_qs">Hızlı Ayarlar</string>
+    <string name="slot_qs_short">Hızlı Ayar</string>
+    <string name="slot_sound">Ses Modu</string>
+    <string name="slot_silent">Sessiz</string>
+    <string name="slot_vibrate">Titreşim</string>
+    <string name="slot_ring">Zil Açık</string>
+    <string name="slot_camera">Kamera</string>
+    <string name="slot_calc">Hesap Makinesi</string>
+    <string name="slot_calc_short">Hesap Mak.</string>
+    <string name="slot_open_app">Uygulama Aç</string>
+    <string name="slot_default">Kısayol</string>
+    <string name="act_default">Varsayılan</string>
+    <string name="act_quick_panel">Hızlı Panel</string>
+    <string name="act_none">Yok</string>
+
+    <!-- İzinler -->
+    <string name="perm_overlay">Ekran üstünde gösterme</string>
+    <string name="perm_notif_access">Bildirim erişimi</string>
+    <string name="perm_a11y">Erişilebilirlik</string>
+    <string name="perm_battery_opt">Pil optimizasyonu muafiyeti</string>
+    <string name="perm_post_notif">Bildirim izni</string>
+    <string name="perm_bt_connect">Bluetooth cihaz adı</string>
+    <string name="perm_write_settings">Parlaklık kontrol izni</string>
+    <string name="perm_steps">Adım sayacı izni</string>
+    <string name="dlg_a11y_title">Erişilebilirlik İzni</string>
+    <string name="dlg_a11y_msg">DynamicLand, adanın durum çubuğunda görünmesi ve dokunma kısayolları için Erişilebilirlik Hizmetini kullanır. Ekran içeriği okunmaz veya kaydedilmez.</string>
+
+    <!-- Uygulama Filtresi -->
+    <string name="app_filter_title">Uygulama filtresi</string>
+    <string name="app_filter_desc">Kapalı olan uygulamaların bildirimleri adada gösterilmez.</string>
+
+    <!-- Uyarılar (Toast) -->
+    <string name="toast_grant_overlay">Önce ekran üstü iznini ver</string>
+    <string name="toast_press_start">Önce Başlat\'a bas</string>
+    <string name="toast_applied">%1$s uygulandı</string>
+    <string name="toast_copied_clipboard">Panoya kopyalandı</string>
+    <string name="toast_restored">Geri yüklendi</string>
+    <string name="toast_invalid_backup">Geçerli yedek yok</string>
+    <string name="toast_reset">Sıfırlandı</string>
+    <string name="toast_torch_error">El feneri açılamadı</string>
+    <string name="toast_a11y_required">Erişilebilirlik izni gerekli</string>
+    <string name="toast_dnd_required">Rahatsız Etme izni gerekli</string>
+    <string name="toast_calc_not_found">Hesap makinesi bulunamadı</string>
+    <string name="toast_pick_app_hint">Ayarlar &gt; Hareketler sekmesinden uygulama seçin</string>
+    <string name="toast_app_open_fail">Uygulama açılamadı</string>
+
+    <!-- Ada Çalışma Zamanı Metinleri -->
+    <string name="call_decline">Reddet</string>
+    <string name="call_answer">Cevapla</string>
+    <string name="call_end">Görüşmeyi Bitir</string>
+    <string name="call_ringing">Arıyor...</string>
+    <string name="call_incoming">Gelen arama</string>
+    <string name="call_ongoing">Görüşme sürüyor</string>
+    <string name="fmt_call_duration">Görüşme: %1$s</string>
+    <string name="live_screen_record">Ekran Kaydı</string>
+    <string name="live_recording">Kayıt sürüyor</string>
+    <string name="live_route_active">Rota aktif</string>
+    <string name="live_alarm">Alarm</string>
+    <string name="live_alarm_ringing">Alarm çalıyor</string>
+    <string name="live_timer_sub">Geri sayım</string>
+    <string name="live_stopwatch_sub">Kronometre</string>
+    <string name="live_navi_sub">Navigasyon aktif</string>
+    <string name="live_rec_sub">Ekran kaydı sürüyor</string>
+    <string name="live_dl_sub">İndiriliyor</string>
+    <string name="live_dl_short">İniyor</string>
+    <string name="notif_privacy_title">Yeni bildirim</string>
+    <string name="notif_privacy_sub">İçeriği görmek için gizlilik modunu kapatın</string>
+    <string name="idle_battery_lbl">Pil</string>
+    <string name="idle_steps_lbl">Adım</string>
+    <string name="idle_weather_lbl">Hava</string>
+
+    <!-- HUD Sistem Olayları -->
+    <string name="hud_torch">El feneri</string>
+    <string name="hud_on">Açık</string>
+    <string name="hud_off">Kapalı</string>
+    <string name="hud_power_saver">Pil tasarrufu</string>
+    <string name="hud_location_on">Konum açıldı</string>
+    <string name="hud_location_off">Konum kapandı</string>
+    <string name="hud_gps_active">GPS aktif</string>
+    <string name="hud_gps_off">GPS kapalı</string>
+    <string name="hud_hotspot_on">Hotspot açık</string>
+    <string name="hud_hotspot_off">Hotspot kapalı</string>
+    <string name="hud_ap_active">Erişim noktası aktif</string>
+    <string name="hud_ap_off">Erişim noktası kapandı</string>
+    <string name="hud_brightness">Parlaklık</string>
+    <string name="hud_wifi">Wi‑Fi</string>
+    <string name="hud_mobile_data">Mobil veri</string>
+    <string name="hud_internet">İnternet</string>
+    <string name="hud_silent_mode">Sessiz mod</string>
+    <string name="hud_ringer_off">Zil kapalı</string>
+    <string name="hud_vibrate_mode">Titreşim modu</string>
+    <string name="hud_ringer_silent">Zil sessiz</string>
+    <string name="hud_ring_mode">Zil modu</string>
+    <string name="hud_sound_on">Ses açık</string>
+    <string name="hud_vol_call">Arama Sesi</string>
+    <string name="hud_vol_ring">Zil Sesi</string>
+    <string name="hud_vol_media">Medya Sesi</string>
+    <string name="hud_dnd">Rahatsız Etme</string>
+    <string name="hud_notifs_off">Bildirimler kapalı</string>
+    <string name="hud_notifs_on">Bildirimler açık</string>
+    <string name="hud_dnd_off">Rahatsız Etme kapalı</string>
+    <string name="hud_airplane">Uçak modu</string>
+    <string name="hud_headset">Kulaklık</string>
+    <string name="hud_plugged_in">Takıldı</string>
+    <string name="hud_unplugged">Çıkarıldı</string>
+    <string name="hud_overheat">Cihaz ısındı</string>
+    <string name="hud_fast_charge_w">Hızlı şarj • %1$dW</string>
+    <string name="hud_charging_w">Şarj oluyor • %1$dW</string>
+    <string name="hud_charging">Şarj oluyor</string>
+    <string name="hud_battery_full">Pil doldu</string>
+    <string name="hud_battery_low">Düşük pil</string>
+    <string name="hud_offline">Bağlantı yok</string>
+    <string name="hud_internet_lost">İnternet kesildi</string>
+    <string name="hud_connected">Bağlandı</string>
+    <string name="hud_disconnected">Bağlantı kesildi</string>
+    <string name="hud_bt_device">Bluetooth cihazı</string>
+
+    <!-- Hava Durumu -->
+    <string name="weather_clear">Açık</string>
+    <string name="weather_cloudy">Bulutlu</string>
+    <string name="weather_foggy">Sisli</string>
+    <string name="weather_rainy">Yağmurlu</string>
+    <string name="weather_snowy">Karlı</string>
+    <string name="weather_storm">Fırtına</string>
+
+    <!-- Demolar -->
+    <string name="demo_phone_app">Telefon</string>
+    <string name="demo_caller">Mehmet Yılmaz</string>
+    <string name="demo_call_status">Mobil • Gelen arama</string>
+    <string name="demo_track_title">Neon Geceler</string>
+    <string name="demo_track_artist">Dynamic Artist</string>
+    <string name="demo_clock_app">Saat</string>
+    <string name="demo_timer_title">Yemek Sayacı</string>
+    <string name="demo_timer_sub">Geri sayım aktif</string>
+    <string name="demo_maps_app">Haritalar</string>
+    <string name="demo_navi_title">350 m sonra sağa dön</string>
+    <string name="demo_navi_sub">Atatürk Bulvarı</string>
+    <string name="demo_notif_1_sender">Ayşe</string>
+    <string name="demo_notif_1_text">Akşam buluşuyor muyuz?</string>
+    <string name="demo_notif_2_sender">can.kaya</string>
+    <string name="demo_notif_2_text">Gönderini beğendi</string>
+    <string name="demo_notif_3_sender">Proje Grubu</string>
+    <string name="demo_notif_3_text">Yeni sürüm hazır</string>
+    <string name="demo_action_open">Aç</string>
+</resources>

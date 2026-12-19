@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DynamicLand</string>
+    <string name="a11y_desc">DynamicLand Accessibility Service displays the dynamic island over the status bar and performs user-triggered touch shortcuts (expand, screenshot, lock screen). Screen content is never read, collected, or shared.</string>
+    <string name="fgs_active">DynamicLand active</string>
+
+    <!-- Formats & Units -->
+    <string name="fmt_percent">%1$d%%</string>
+    <string name="unit_sec">s</string>
+
+    <!-- Tabs -->
+    <string name="tab_general">General</string>
+    <string name="tab_music">Music</string>
+    <string name="tab_events">Events</string>
+    <string name="tab_live">Live</string>
+    <string name="tab_widget">Widget</string>
+    <string name="tab_gestures">Gestures</string>
+
+    <!-- Section Headers -->
+    <string name="sec_preview">PREVIEW</string>
+    <string name="sec_status_perms">STATUS &amp; PERMISSIONS</string>
+    <string name="sec_hyperos">HYPEROS &amp; ANDROID 13 COMPATIBILITY</string>
+    <string name="sec_test">TEST</string>
+    <string name="sec_size_pos">SIZE &amp; POSITION</string>
+    <string name="sec_theme_palette">THEME &amp; COLOR PALETTE</string>
+    <string name="sec_notif_screen">NOTIFICATIONS &amp; DISPLAY</string>
+    <string name="sec_profiles_backup">PROFILES &amp; BACKUP</string>
+    <string name="sec_music_card">MUSIC CARD</string>
+    <string name="sec_event_size">EVENT SIZE</string>
+    <string name="sec_system_events">SYSTEM EVENTS</string>
+    <string name="sec_live_activities">LIVE ACTIVITIES</string>
+    <string name="sec_idle_widget">IDLE WIDGET</string>
+    <string name="sec_weather">WEATHER</string>
+    <string name="sec_quick_shortcuts">QUICK SHORTCUTS</string>
+    <string name="sec_gestures">GESTURES</string>
+
+    <!-- Buttons & Controls -->
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_setup">Set up</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_go_settings">Open Settings</string>
+    <string name="btn_app_info_restricted">App Info (Restricted Settings)</string>
+    <string name="btn_autostart">Autostart Permission</string>
+    <string name="btn_battery_unrestricted">Battery Saver: No Restrictions</string>
+    <string name="btn_test_notif">Test Notification</string>
+    <string name="btn_preview_call">Preview Incoming Call</string>
+    <string name="btn_preview_music">Preview Music Card</string>
+    <string name="btn_preview_live">Preview Live Activity</string>
+    <string name="btn_test_hud">Try System Event</string>
+    <string name="btn_phone_floating_notif">Phone Floating Notification Settings</string>
+    <string name="btn_app_filter">App Filter</string>
+    <string name="btn_backup_clipboard">Backup (Copy to Clipboard)</string>
+    <string name="btn_restore_clipboard">Restore (From Clipboard)</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_save_refresh">Save &amp; Refresh</string>
+    <string name="btn_open_app">Open App</string>
+    <string name="btn_close">Close</string>
+    <string name="btn_clear_all">Clear All</string>
+    <string name="btn_pick_app">Choose App</string>
+    <string name="fmt_picked_app">App: %1$s</string>
+
+    <!-- Sliders & Switches -->
+    <string name="lbl_width">Width</string>
+    <string name="lbl_height">Height</string>
+    <string name="lbl_top_margin">Top offset</string>
+    <string name="lbl_x_offset">Horizontal offset</string>
+    <string name="lbl_theme">Island theme</string>
+    <string name="lbl_palette">Color palette</string>
+    <string name="lbl_open_anim">Opening animation</string>
+    <string name="lbl_bounce">Fluidity</string>
+    <string name="lbl_motion_blur">Motion blur</string>
+    <string name="lbl_notif_glow">Notification glow</string>
+    <string name="lbl_show_lockscreen">Show on lock screen</string>
+    <string name="lbl_hide_fullscreen">Hide in fullscreen / shade</string>
+    <string name="lbl_suppress_sys_notif">Suppress system notifications</string>
+    <string name="lbl_privacy_mode">Privacy mode</string>
+    <string name="lbl_notif_duration">Notification duration</string>
+    <string name="lbl_always_visible">Always visible</string>
+    <string name="lbl_idle_width">Always-visible width</string>
+    <string name="lbl_idle_height">Always-visible height</string>
+    <string name="lbl_boot_autostart">Start automatically on boot</string>
+    <string name="lbl_compact_style">Compact island style</string>
+    <string name="lbl_topright_logo_size">Top-right app icon size</string>
+    <string name="lbl_wave_bar">Wavy progress bar</string>
+    <string name="lbl_hud_extra_w">Extra width (0 = auto compact)</string>
+    <string name="lbl_hud_extra_h">Extra height</string>
+    <string name="lbl_hud_duration">Display duration</string>
+    <string name="lbl_ev_volume">Volume bar</string>
+    <string name="lbl_ev_brightness">Brightness bar</string>
+    <string name="lbl_ev_torch">Flashlight</string>
+    <string name="lbl_ev_hotspot">Hotspot</string>
+    <string name="lbl_ev_location">Location (GPS)</string>
+    <string name="lbl_ev_saver">Battery saver</string>
+    <string name="lbl_ev_temp">Device overheating</string>
+    <string name="lbl_temp_threshold">Temperature threshold</string>
+    <string name="lbl_ev_charge">Charging &amp; fast charging</string>
+    <string name="lbl_ev_full">Battery full</string>
+    <string name="lbl_ev_low">Low battery</string>
+    <string name="lbl_low_pct">Low battery threshold</string>
+    <string name="lbl_ev_net">Internet status</string>
+    <string name="lbl_ev_bt">Bluetooth connected</string>
+    <string name="lbl_ev_bt_off">Bluetooth disconnected</string>
+    <string name="lbl_ev_ringer">Ring / vibrate / silent</string>
+    <string name="lbl_ev_dnd">Do Not Disturb</string>
+    <string name="lbl_ev_air">Airplane mode</string>
+    <string name="lbl_ev_headset">Headset</string>
+    <string name="lbl_privacy_dots">Camera / microphone indicator</string>
+    <string name="lbl_live_activities">Live activities</string>
+    <string name="lbl_calls">Calls</string>
+    <string name="lbl_live_clock">Clock, timer &amp; alarm</string>
+    <string name="lbl_live_navi">Navigation</string>
+    <string name="lbl_live_rec">Screen recording</string>
+    <string name="lbl_live_dl">Download ring</string>
+    <string name="lbl_idle_widget_desc">Placed on the left and right of the camera cutout.</string>
+    <string name="lbl_widget_type">Widget type</string>
+    <string name="lbl_cutout_gap">Camera cutout gap</string>
+    <string name="hint_weather_city">City (leave empty for auto)</string>
+    <string name="lbl_weather_waiting">Waiting for auto-detect</string>
+    <string name="lbl_updating">Updating...</string>
+    <string name="lbl_quick_panel_enable">Quick shortcuts menu</string>
+    <string name="lbl_slot_1">Button 1 (Left)</string>
+    <string name="lbl_slot_2">Button 2 (Center)</string>
+    <string name="lbl_slot_3">Button 3 (Right)</string>
+    <string name="lbl_act_tap">Single tap</string>
+    <string name="lbl_act_double_tap">Double tap</string>
+    <string name="lbl_act_long_press">Long press</string>
+    <string name="lbl_act_swipe_up">Swipe up</string>
+    <string name="lbl_act_swipe_down">Swipe down</string>
+    <string name="hint_search">Search...</string>
+
+    <!-- Options & Segments -->
+    <string name="theme_classic">Classic</string>
+    <string name="theme_liquid">Liquid Glass</string>
+    <string name="theme_neon">Neon</string>
+    <string name="theme_smoked">Smoked</string>
+    <string name="pal_dynamic">Dynamic</string>
+    <string name="pal_aurora">Aurora</string>
+    <string name="pal_sunset">Sunset</string>
+    <string name="pal_emerald">Emerald</string>
+    <string name="pal_mono">Monochrome</string>
+    <string name="anim_spring">Spring</string>
+    <string name="anim_punch">Cutout</string>
+    <string name="style_plain">Plain</string>
+    <string name="style_gradient">Gradient</string>
+    <string name="style_glow">Glow</string>
+    <string name="prof_mono">Monochrome</string>
+    <string name="prof_liquid">Liquid Glass</string>
+    <string name="prof_minimal">Minimal</string>
+    <string name="widget_none">None</string>
+    <string name="widget_clock">Clock</string>
+    <string name="widget_battery">Battery</string>
+    <string name="widget_steps">Steps</string>
+    <string name="widget_weather">Weather</string>
+
+    <!-- Quick Slot & Gesture Actions -->
+    <string name="slot_torch">Flashlight</string>
+    <string name="slot_torch_on">Torch On</string>
+    <string name="slot_screenshot">Screenshot</string>
+    <string name="slot_screenshot_short">Shot</string>
+    <string name="slot_lock">Lock Screen</string>
+    <string name="slot_lock_short">Lock</string>
+    <string name="slot_notifs">Notification Shade</string>
+    <string name="slot_notifs_short">Notifs</string>
+    <string name="slot_qs">Quick Settings</string>
+    <string name="slot_qs_short">Quick Set.</string>
+    <string name="slot_sound">Sound Mode</string>
+    <string name="slot_silent">Silent</string>
+    <string name="slot_vibrate">Vibrate</string>
+    <string name="slot_ring">Ring On</string>
+    <string name="slot_camera">Camera</string>
+    <string name="slot_calc">Calculator</string>
+    <string name="slot_calc_short">Calc</string>
+    <string name="slot_open_app">Open App</string>
+    <string name="slot_default">Shortcut</string>
+    <string name="act_default">Default</string>
+    <string name="act_quick_panel">Quick Panel</string>
+    <string name="act_none">None</string>
+
+    <!-- Permissions -->
+    <string name="perm_overlay">Display over other apps</string>
+    <string name="perm_notif_access">Notification access</string>
+    <string name="perm_a11y">Accessibility</string>
+    <string name="perm_battery_opt">Battery optimization exemption</string>
+    <string name="perm_post_notif">Notification permission</string>
+    <string name="perm_bt_connect">Bluetooth device name</string>
+    <string name="perm_write_settings">Brightness control permission</string>
+    <string name="perm_steps">Step counter permission</string>
+    <string name="dlg_a11y_title">Accessibility Permission</string>
+    <string name="dlg_a11y_msg">DynamicLand uses the Accessibility Service to display the island over the status bar and run touch shortcuts. Screen content is never read or recorded.</string>
+
+    <!-- App Filter -->
+    <string name="app_filter_title">App Filter</string>
+    <string name="app_filter_desc">Notifications from disabled apps will not be shown in the island.</string>
+
+    <!-- Toasts -->
+    <string name="toast_grant_overlay">Grant overlay permission first</string>
+    <string name="toast_press_start">Press Start first</string>
+    <string name="toast_applied">%1$s applied</string>
+    <string name="toast_copied_clipboard">Copied to clipboard</string>
+    <string name="toast_restored">Settings restored</string>
+    <string name="toast_invalid_backup">No valid backup found</string>
+    <string name="toast_reset">Settings reset</string>
+    <string name="toast_torch_error">Could not toggle flashlight</string>
+    <string name="toast_a11y_required">Accessibility permission required</string>
+    <string name="toast_dnd_required">Do Not Disturb permission required</string>
+    <string name="toast_calc_not_found">Calculator app not found</string>
+    <string name="toast_pick_app_hint">Select an app in Settings &gt; Gestures</string>
+    <string name="toast_app_open_fail">Could not open app</string>
+
+    <!-- Island Runtime Labels -->
+    <string name="call_decline">Decline</string>
+    <string name="call_answer">Answer</string>
+    <string name="call_end">End Call</string>
+    <string name="call_ringing">Ringing...</string>
+    <string name="call_incoming">Incoming call</string>
+    <string name="call_ongoing">Call in progress</string>
+    <string name="fmt_call_duration">Call: %1$s</string>
+    <string name="live_screen_record">Screen Recording</string>
+    <string name="live_recording">Recording</string>
+    <string name="live_route_active">Route active</string>
+    <string name="live_alarm">Alarm</string>
+    <string name="live_alarm_ringing">Alarm ringing</string>
+    <string name="live_timer_sub">Countdown</string>
+    <string name="live_stopwatch_sub">Stopwatch</string>
+    <string name="live_navi_sub">Navigation active</string>
+    <string name="live_rec_sub">Screen recording active</string>
+    <string name="live_dl_sub">Downloading</string>
+    <string name="live_dl_short">Saving</string>
+    <string name="notif_privacy_title">New notification</string>
+    <string name="notif_privacy_sub">Disable privacy mode to view content</string>
+    <string name="idle_battery_lbl">Bat</string>
+    <string name="idle_steps_lbl">Steps</string>
+    <string name="idle_weather_lbl">Weather</string>
+
+    <!-- HUD System Events -->
+    <string name="hud_torch">Flashlight</string>
+    <string name="hud_on">On</string>
+    <string name="hud_off">Off</string>
+    <string name="hud_power_saver">Battery saver</string>
+    <string name="hud_location_on">Location on</string>
+    <string name="hud_location_off">Location off</string>
+    <string name="hud_gps_active">GPS active</string>
+    <string name="hud_gps_off">GPS off</string>
+    <string name="hud_hotspot_on">Hotspot on</string>
+    <string name="hud_hotspot_off">Hotspot off</string>
+    <string name="hud_ap_active">Access point active</string>
+    <string name="hud_ap_off">Access point off</string>
+    <string name="hud_brightness">Brightness</string>
+    <string name="hud_wifi">Wi‑Fi</string>
+    <string name="hud_mobile_data">Mobile data</string>
+    <string name="hud_internet">Internet</string>
+    <string name="hud_silent_mode">Silent mode</string>
+    <string name="hud_ringer_off">Ringer muted</string>
+    <string name="hud_vibrate_mode">Vibrate mode</string>
+    <string name="hud_ringer_silent">Ringer silent</string>
+    <string name="hud_ring_mode">Ring mode</string>
+    <string name="hud_sound_on">Sound on</string>
+    <string name="hud_vol_call">Call Volume</string>
+    <string name="hud_vol_ring">Ring Volume</string>
+    <string name="hud_vol_media">Media Volume</string>
+    <string name="hud_dnd">Do Not Disturb</string>
+    <string name="hud_notifs_off">Notifications muted</string>
+    <string name="hud_notifs_on">Notifications on</string>
+    <string name="hud_dnd_off">Do Not Disturb off</string>
+    <string name="hud_airplane">Airplane mode</string>
+    <string name="hud_headset">Headset</string>
+    <string name="hud_plugged_in">Connected</string>
+    <string name="hud_unplugged">Disconnected</string>
+    <string name="hud_overheat">Device warm</string>
+    <string name="hud_fast_charge_w">Fast charging • %1$dW</string>
+    <string name="hud_charging_w">Charging • %1$dW</string>
+    <string name="hud_charging">Charging</string>
+    <string name="hud_battery_full">Battery full</string>
+    <string name="hud_battery_low">Low battery</string>
+    <string name="hud_offline">No connection</string>
+    <string name="hud_internet_lost">Internet lost</string>
+    <string name="hud_connected">Connected</string>
+    <string name="hud_disconnected">Disconnected</string>
+    <string name="hud_bt_device">Bluetooth device</string>
+
+    <!-- Weather Conditions -->
+    <string name="weather_clear">Clear</string>
+    <string name="weather_cloudy">Cloudy</string>
+    <string name="weather_foggy">Foggy</string>
+    <string name="weather_rainy">Rainy</string>
+    <string name="weather_snowy">Snowy</string>
+    <string name="weather_storm">Storm</string>
+
+    <!-- Demos -->
+    <string name="demo_phone_app">Phone</string>
+    <string name="demo_caller">Alex Carter</string>
+    <string name="demo_call_status">Mobile • Incoming call</string>
+    <string name="demo_track_title">Neon Nights</string>
+    <string name="demo_track_artist">Dynamic Artist</string>
+    <string name="demo_clock_app">Clock</string>
+    <string name="demo_timer_title">Kitchen Timer</string>
+    <string name="demo_timer_sub">Countdown active</string>
+    <string name="demo_maps_app">Maps</string>
+    <string name="demo_navi_title">Turn right in 350 m</string>
+    <string name="demo_navi_sub">Main Boulevard</string>
+    <string name="demo_notif_1_sender">Emma</string>
+    <string name="demo_notif_1_text">Are we meeting tonight?</string>
+    <string name="demo_notif_2_sender">alex.dev</string>
+    <string name="demo_notif_2_text">Liked your post</string>
+    <string name="demo_notif_3_sender">Project Group</string>
+    <string name="demo_notif_3_text">New release is ready</string>
+    <string name="demo_action_open">Open</string>
+</resources>
