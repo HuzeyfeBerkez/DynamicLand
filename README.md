@@ -10,7 +10,7 @@ Get the latest APK from [Releases](https://github.com/HuzeyfeBerkez/DynamicLand/
 
 ## Features
 
-- **120Hz Smooth Animations** — Fluid spring transitions around the camera cutout.
+- **Smooth Animations** — Fluid spring transitions around the camera cutout.
 - **Notifications & Calls** — Expandable notification cards with swipe-to-dismiss and call controls.
 - **Media & Live Activities** — Music controls with album art, timers, navigation, screen recording, and download progress.
 - **System Indicators** — Volume, brightness, charging, Bluetooth, flashlight, and status alerts.
